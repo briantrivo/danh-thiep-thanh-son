@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Nguyễn;Thanh Sơn;;;
+FN;CHARSET=UTF-8:Nguyễn Thanh Sơn
+ORG;CHARSET=UTF-8:Astronixa LLC - Ohana Ecosystem
+TITLE;CHARSET=UTF-8:Giám Đốc Vận Hành Châu Á Astronixa
+TEL;TYPE=CELL,VOICE,PREF:+84983903988
+EMAIL;TYPE=WORK,INTERNET:ceo@astronixa.com
+URL;TYPE=Website:https://astronixa.com
+URL;TYPE=WebApp:https://apps.astronixa.com/
+URL;TYPE=Zalo:https://zalo.me/0983903988
+NOTE;CHARSET=UTF-8:Giám Đốc Vận Hành Châu Á Astronixa | One Universe - One Family | Hệ sinh thái số Ohana Super App & AI
+END:VCARD
