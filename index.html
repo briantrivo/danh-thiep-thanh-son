@@ -837,6 +837,12 @@
             </span>
             <span class="font-bold text-[#831843] truncate">ceo@astronixa.com</span>
           </a>
+          <a href="https://danh-thiep-thanh-son.vercel.app/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 pt-1 border-t border-purple-200/60 hover:opacity-85 transition-opacity">
+            <span class="w-5 h-5 rounded-md bg-violet-100 text-[#6D28D9] flex items-center justify-center shrink-0">
+              <i data-lucide="link-2" class="w-3.5 h-3.5"></i>
+            </span>
+            <span class="font-bold text-[#5B21B6] truncate">danh-thiep-thanh-son.vercel.app</span>
+          </a>
         </div>
 
         <!-- 6. Larger Symmetrical Bottom Two-Tone Sweeping Gradient Wave -->
@@ -1423,12 +1429,12 @@
         ctx.font = '700 18px "Plus Jakarta Sans", sans-serif';
         ctx.fillText('Google Play  •  App Store  (Ohana - Astro)', W / 2, 764);
 
-        // 5. Vibrant Airy Frosted Contact Panel (Website above Computer Web App, Email instead of FB)
+        // 5. Vibrant Airy Frosted Contact Panel (Website above Computer Web App, Email, Card Link)
         ctx.fillStyle = 'rgba(255, 255, 255, 0.58)';
         ctx.strokeStyle = 'rgba(255, 255, 255, 0.80)';
         ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.roundRect(48, 800, W - 96, 224, 28);
+        ctx.roundRect(48, 794, W - 96, 252, 28);
         ctx.fill();
         ctx.stroke();
 
@@ -1436,13 +1442,14 @@
           { text: '📱  0983 903 988 (Hotline / Zalo)', color: '#1E1B4B' },
           { text: '🌐  www.astronixa.com', color: '#1E3A8A' },
           { text: '🖥️  apps.astronixa.com (Web App)', color: '#0E7490' },
-          { text: '✉️  ceo@astronixa.com', color: '#831843' }
+          { text: '✉️  ceo@astronixa.com', color: '#831843' },
+          { text: '🔗  danh-thiep-thanh-son.vercel.app', color: '#5B21B6' }
         ];
         ctx.textAlign = 'left';
-        ctx.font = '700 24px "Plus Jakarta Sans", sans-serif';
+        ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
         contactRows.forEach((row, idx) => {
           ctx.fillStyle = row.color;
-          ctx.fillText(row.text, 92, 852 + idx * 46);
+          ctx.fillText(row.text, 92, 838 + idx * 43);
         });
 
         // 6. Larger Symmetrical Bottom Two-Tone Sweeping Curves
